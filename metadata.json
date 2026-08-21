@@ -1,0 +1,6 @@
+{
+  "name": "Vanilla Notes App",
+  "description": "A notes management system built with 100% vanilla JavaScript, HTML, and CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
